@@ -1,0 +1,4 @@
+Login to Azure portal
+List all VMs
+Download latest billing report
+Send me a Slack if any cost over $100 appears
